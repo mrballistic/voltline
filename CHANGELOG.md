@@ -2,6 +2,18 @@
 
 All notable changes to Voltline are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 1.2.4 (2026-12-03)
+
+### Changed
+
+- Every dependency is on its current release: MUI 9.6, Vite 8.4, Vitest 5.1.2, ESLint 10.16, typescript-eslint 8.74, Playwright 1.65.2 and @testing-library/jest-dom 8, with Tauri 2.13 for the desktop app (which now needs Rust 1.92 to build). TypeScript stays on 6.0 until typescript-eslint accepts 7.
+- The workflows use actions/setup-node 7.2.0 and the current stable Rust toolchain action.
+
+### Security
+
+- The desktop app’s `cookie` crate is 0.18.3, which generates private-cookie nonces with the operating system’s random source. Voltline doesn’t use private cookies, so nothing was exposed.
+- `cross-spawn`, a build-time tool only, is past a command injection flaw that affected Windows.
+
 ## 1.2.3 (2026-11-14)
 
 ### Added
