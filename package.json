@@ -25,7 +25,7 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@fontsource/orbitron": "^5.3.0",
+    "@fontsource/orbitron": "^6.0.0",
     "@fontsource/rajdhani": "^6.0.0",
     "@mui/material": "^9.6.0",
     "gsap": "^3.15.1",
